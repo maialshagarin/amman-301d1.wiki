@@ -7,8 +7,11 @@
 ** we can use jQuery to :
 
 Select elements .
+
 Perform tasks.
+
 Handling event.
+
 ** too find element we can use css selector .
 
  **jQuery makes it easier to handle events because the
