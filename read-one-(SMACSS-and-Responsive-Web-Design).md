@@ -1,6 +1,7 @@
 Responsive Web Design  is building a website suitable to work on every device and every screen size, no matter how large or small, mobile or desktop.  
 the main components of responsive web design
  1.Flexible Layoutsbuilding the layout of a website with a flexible grid (using relative length units, most commonly percentages or em units) .
+
 note :  do not  use fixed  measurement units, such as pixels or inches.
 2.Media Queriesthe ability to specify different styles for individual browser and device circumstances .
 ways to use media queries :
